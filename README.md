@@ -13,11 +13,10 @@ I'm a pharmacist and pharmacometrician based in Accra, Ghana. I build models and
 | --- | --- | --- |
 | [Pharmacy inventory optimisation](https://github.com/Yensombre/ACO-Procurement) | Weight-tuned reorder policies and a 180-day simulation for 246 medicines at a UN field hospital; a Shiny app produces budget-capped monthly orders | R, Shiny, data.table, ggplot2 |
 | Neonatal aminoglycoside PopPK/PD | Gentamicin vs amikacin exposure in 154 Ghanaian neonates, with probability of target attainment and bootstrap CIs (manuscript under review) | Julia, Pumas.jl |
-| Dental epidemiology in a peacekeeping clinic | 18 months of clinic records: ICD-10 standardisation, negative binomial and logistic regression models | R, tidyverse, Quarto |
 
 ### Tools
 
-`R` · `Shiny` · `Julia` · `Pumas.jl` · `Monolix` · `tidyverse` · `ggplot2` · `Quarto` · `Docker`
+`R` · `Shiny` · `Julia` · `Pumas.jl` · `Monolix` · `tidyverse` · `ggplot2` · `Docker`
 
 ### Contact
 
