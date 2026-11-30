@@ -1,1 +1,0 @@
- await functionName(now.getDate())
